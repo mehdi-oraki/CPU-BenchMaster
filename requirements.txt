@@ -1,0 +1,8 @@
+langgraph>=0.2.25
+langchain-core>=0.3.5
+psutil>=5.9.0
+requests>=2.31.0
+beautifulsoup4>=4.12.2
+lxml>=5.1.0
+pandas>=2.1.0
+

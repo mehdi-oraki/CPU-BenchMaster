@@ -1,0 +1,20 @@
+{
+  "13th Gen Intel(R) Core(TM) i7-13650HX": {
+    "error": "detail_url_not_found"
+  },
+  "Intel Core i9-14900K": {
+    "error": "detail_url_not_found"
+  },
+  "Intel Core Ultra 9 285K": {
+    "error": "detail_url_not_found"
+  },
+  "AMD Ryzen 9 9950X": {
+    "error": "detail_url_not_found"
+  },
+  "AMD Ryzen 7 9700X": {
+    "error": "detail_url_not_found"
+  },
+  "Apple M4": {
+    "error": "detail_url_not_found"
+  }
+}

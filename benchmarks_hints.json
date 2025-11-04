@@ -1,0 +1,51 @@
+{
+  "13th Gen Intel(R) Core(TM) i7-13650HX": {
+    "cpu_mark": 30000,
+    "single_thread": 3800,
+    "release_date": "2023 Q1",
+    "tdp_watts": "55 W",
+    "clock_speed": "2.6 GHz (Boost ~4.9 GHz)",
+    "price": ""
+  },
+  "Intel Core i9-14900K": {
+    "cpu_mark": 61000,
+    "single_thread": 4900,
+    "release_date": "2023 Q4",
+    "tdp_watts": "125 W",
+    "clock_speed": "3.2 GHz (Boost 6.0 GHz)",
+    "price": "$589"
+  },
+  "Intel Core Ultra 9 285K": {
+    "cpu_mark": 52000,
+    "single_thread": 4400,
+    "release_date": "2024 Q4",
+    "tdp_watts": "125 W",
+    "clock_speed": "Base/Boost",
+    "price": ""
+  },
+  "AMD Ryzen 9 9950X": {
+    "cpu_mark": 74000,
+    "single_thread": 4600,
+    "release_date": "2024 Q3",
+    "tdp_watts": "170 W",
+    "clock_speed": "4.3 GHz (Boost 5.7 GHz)",
+    "price": "$699"
+  },
+  "AMD Ryzen 7 9700X": {
+    "cpu_mark": 47000,
+    "single_thread": 4200,
+    "release_date": "2024 Q3",
+    "tdp_watts": "65 W",
+    "clock_speed": "3.8 GHz (Boost 5.5 GHz)",
+    "price": "$359"
+  },
+  "Apple M4": {
+    "cpu_mark": 42000,
+    "single_thread": 4400,
+    "release_date": "2024 Q4",
+    "tdp_watts": "~25 W",
+    "clock_speed": "N/A",
+    "price": ""
+  }
+}
+
