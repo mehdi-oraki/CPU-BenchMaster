@@ -49,3 +49,4 @@ python cpu_agent/main.py
 - Additional nodes perform light scraping of reputable benchmark sources (PassMark, CPU market share) using `requests` and `BeautifulSoup` with a user-agent header and basic robots.txt respect. A pandas comparison table is printed for the user's CPU vs. five recent, in-demand CPUs (latest releases within ~12–18 months, 2025+ when available).
 - Fallback sources include UserBenchmark and CPU-Monkey (Cinebench R23 Single/Multi). If a site blocks automated access, you can optionally provide manual hints in `cpu_agent/benchmarks_hints.json`, which the script will merge to fill missing scores.
 
+
